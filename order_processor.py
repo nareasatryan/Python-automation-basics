@@ -1,6 +1,7 @@
 order = {
     "name": "Anna",
-    "status": "New"
+    "status": "New",
+    "email": "anna@gmail.com"
 }
 
 if order["status"] == "New":
